@@ -11,6 +11,10 @@
   <body>
     <main>
       <div id="search-box">
+        <label for="show-select">Choose a TV show</label>
+        <select id="show-select">
+          <option value="">Loading TV shows...</option>
+        </select>
         <label for="search-input">Search episodes:</label>
         <input
           type="search"
@@ -36,8 +40,6 @@
         >TVMaze.com</a
       >.
     </footer>
-    <!-- Loads a provided function called getAllEpisodes() which returns all episodes -->
-    <script src="episodes.js"></script>
 
     <!-- Loads YOUR javascript code -->
     <script src="script.js"></script>
